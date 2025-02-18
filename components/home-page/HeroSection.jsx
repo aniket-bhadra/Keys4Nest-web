@@ -1,5 +1,6 @@
 import { Box, Button, Flex, Image, Text } from "@chakra-ui/react";
 import React from "react";
+import Link from "next/link";
 
 import themeColors from "../../utils/theme";
 
@@ -56,28 +57,32 @@ const HeroSection = () => {
           Discover your dream home with exclusive collection of properties
         </Text>
         <Flex gap={4}>
-          <Button
-            bg={themeColors.action}
-            color="white"
-            _hover={{ bg: themeColors.actionHover }}
-            size="lg" // Reduced size
-            px={6}
-          >
-            Buy Home
-          </Button>
-          <Button
-            variant="outline"
-            borderColor={themeColors.action}
-            color={themeColors.action}
-            size="lg" // Reduced size
-            px={6}
-            _hover={{
-              bg: themeColors.action,
-              color: "white",
-            }}
-          >
-            Rent Home
-          </Button>
+          <Link href="/search?purpose=for-sale" passHref>
+            <Button
+              bg={themeColors.action}
+              color="white"
+              _hover={{ bg: themeColors.actionHover }}
+              size="lg" // Reduced size
+              px={6}
+            >
+              Buy Home
+            </Button>
+          </Link>
+          <Link href="/search?purpose=for-rent" passHref>
+            <Button
+              variant="outline"
+              borderColor={themeColors.action}
+              color={themeColors.action}
+              size="lg" // Reduced size
+              px={6}
+              _hover={{
+                bg: themeColors.action,
+                color: "white",
+              }}
+            >
+              Rent Home
+            </Button>
+          </Link>
         </Flex>
       </Flex>
     </Box>
