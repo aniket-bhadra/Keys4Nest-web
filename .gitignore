@@ -22,7 +22,7 @@
 # private files
 utils/fetchApi.js
 
-
+temp.js
 
 # debug
 npm-debug.log*
