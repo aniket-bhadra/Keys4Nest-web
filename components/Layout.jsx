@@ -8,7 +8,7 @@ function Layout({ children }) {
   return (
     <>
       <Head>
-        <title>Real Estate</title>
+        <title>keys4nest</title>
       </Head>
       <Box maxWidth="1280px" m="auto">
         <header>
@@ -16,7 +16,7 @@ function Layout({ children }) {
         </header>
         <main>{children}</main>
         <footer>
-          {/* <Footer /> */}
+          <Footer />
         </footer>
       </Box>
     </>
