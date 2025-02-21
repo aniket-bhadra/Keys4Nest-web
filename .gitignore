@@ -19,14 +19,19 @@
 .DS_Store
 *.pem
 
+# private files
+utils/fetchApi.js
+
+
+
 # debug
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# local env files
-.env*.local
+# local  files
+.*.local
 
 # vercel
 .vercel
