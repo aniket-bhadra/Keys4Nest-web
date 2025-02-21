@@ -8,7 +8,7 @@ import { GoVerified } from "react-icons/go";
 import millify from "millify";
 import DefaultImage from "../assets/images/house.jpg";
 import themeColors from "../utils/theme";
-import { formatPurpose } from "../utils/helper";
+import { formatPurpose, titleFormatter } from "../utils/helper";
 
 const PropertyCard = ({
   property: {
@@ -109,7 +109,7 @@ const PropertyCard = ({
               mb={4}
               fontWeight="medium"
             >
-              {title.length > 30 ? `${title.substring(0, 30)}...` : title}
+              {titleFormatter(title)}
             </Text>
 
             <Flex
