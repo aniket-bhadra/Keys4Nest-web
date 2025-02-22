@@ -2,6 +2,8 @@ import { Box, Button, Flex, Grid, Input, Link, Text } from "@chakra-ui/react";
 
 import themeColors from "../utils/theme";
 import { FaFacebook, FaInstagram, FaLinkedin, FaTwitter } from "react-icons/fa";
+import Image from "next/image";
+
 const Footer = () => (
   <Box bg={themeColors.darkBg} color="white">
     <Box maxW="1200px" mx="auto" p={12}>
@@ -18,7 +20,21 @@ const Footer = () => (
             </Text>
             Nest
           </Text>
-          <Text color="gray.400" mb={6}>
+          <Image
+            src="/footer.png"
+            alt="Logo"
+            width={20}
+            height={40}
+            style={{
+              width: "auto",
+              height: "auto",
+              display: "inline-block",
+              position: "relative",
+              bottom: "21px",
+              left: "18px",
+            }}
+          />
+          <Text color="gray.400" mb={6} mt={-3}>
             Your trusted partner in finding the perfect home. We make property
             dreams come true.
           </Text>
