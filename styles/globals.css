@@ -105,3 +105,14 @@ a {
     color-scheme: dark;
   }
 } */
+
+/* NProgress bar color */
+#nprogress .bar {
+  background: #c65d4b;
+}
+
+/* NProgress spinner color */
+#nprogress .spinner-icon {
+  border-top-color: #c65d4b;
+  border-left-color: #c65d4b;
+}

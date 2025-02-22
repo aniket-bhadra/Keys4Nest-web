@@ -18,6 +18,7 @@
     "eslint": "8.30.0",
     "eslint-config-next": "13.0.7",
     "framer-motion": "^7.10.2",
+    "lucide-react": "^0.475.0",
     "millify": "^5.0.1",
     "next": "13.0.7",
     "nprogress": "^0.2.0",
