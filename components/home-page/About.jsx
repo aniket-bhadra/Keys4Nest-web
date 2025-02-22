@@ -2,6 +2,7 @@ import { Box, Button, Flex, Image, Text } from "@chakra-ui/react";
 import React from "react";
 
 import themeColors from "../../utils/theme";
+import Link from "next/link";
 
 const About = () => {
   return (
@@ -122,17 +123,18 @@ const About = () => {
                 </Text>
               </Box>
             </Flex>
-
-            <Button
-              mt={4}
-              bg={themeColors.action}
-              color="white"
-              size="lg"
-              _hover={{ bg: themeColors.actionHover }}
-              px={8}
-            >
-              Learn More About Us
-            </Button>
+            <Link href="/search" passHref>
+              <Button
+                mt={4}
+                bg={themeColors.action}
+                color="white"
+                size="lg"
+                _hover={{ bg: themeColors.actionHover }}
+                px={8}
+              >
+                Discover Your Dream Nest{" "}
+              </Button>
+            </Link>
           </Box>
         </Flex>
       </Flex>
