@@ -30,9 +30,9 @@ const PropertyCard = ({
     <Link href={`/property/${externalID}`} passHref>
       <Flex
         flexWrap="wrap"
-        w="420px"
-        p="5"
-        paddingTop="0px"
+        w={{ base: "100%", sm: "420px" }} // Full width on small screens, fixed width on larger screens
+        p={{ base: 2, sm: 5 }} // Smaller padding on small screens
+        paddingTop="0"
         justifyContent="flex-start"
         cursor="pointer"
       >
@@ -52,7 +52,7 @@ const PropertyCard = ({
             <Image
               src={coverPhoto ? coverPhoto.url : DefaultImage}
               w="100%"
-              h="260px"
+              h={{ base: "200px", sm: "260px" }} // Smaller height on small screens
               objectFit="cover"
               alt="property"
             />
@@ -70,7 +70,7 @@ const PropertyCard = ({
                   px={3}
                   py={1}
                   borderRadius="full"
-                  fontSize="sm"
+                  fontSize={{ base: "xs", sm: "sm" }} // Smaller font on small screens
                   fontWeight="medium"
                 >
                   {formatPurpose(purpose)}
@@ -84,11 +84,13 @@ const PropertyCard = ({
             </Flex>
           </Box>
 
-          <Box p={6}>
+          <Box p={{ base: 4, sm: 6 }}>
+            {" "}
+            {/* Smaller padding on small screens */}
             <Flex justify="space-between" align="center" mb={4}>
               <Box>
                 <Text
-                  fontSize="xl"
+                  fontSize={{ base: "lg", sm: "xl" }} // Smaller font on small screens
                   fontWeight="bold"
                   color={themeColors.textColor}
                   mb={1}
@@ -96,27 +98,29 @@ const PropertyCard = ({
                   AED {millify(price)}
                   {rentFrequency && `/${rentFrequency}`}
                 </Text>
-                <Text color={themeColors.accent} fontSize="sm">
+                <Text
+                  color={themeColors.accent}
+                  fontSize={{ base: "xs", sm: "sm" }}
+                >
                   {location[0].name || "Downtown Dubai"}
                 </Text>
               </Box>
-              <Avatar size="md" src={agency?.logo?.url} />
+              <Avatar size={{ base: "sm", sm: "md" }} src={agency?.logo?.url} />{" "}
+              {/* Smaller avatar on small screens */}
             </Flex>
-
             <Text
-              fontSize="lg"
+              fontSize={{ base: "md", sm: "lg" }} // Smaller font on small screens
               color={themeColors.textColor}
               mb={4}
               fontWeight="medium"
             >
               {titleFormatter(title)}
             </Text>
-
             <Flex
               justify="space-between"
               mb={6}
               color={themeColors.textColor}
-              fontSize="sm"
+              fontSize={{ base: "xs", sm: "sm" }} // Smaller font on small screens
             >
               <Flex align="center" gap={1}>
                 <FaBed />
@@ -131,7 +135,6 @@ const PropertyCard = ({
                 <Text>{millify(area)} sqft</Text>
               </Flex>
             </Flex>
-
             <Button
               w="100%"
               bg={themeColors.action}
@@ -144,8 +147,8 @@ const PropertyCard = ({
                 transform: "translateY(0)",
               }}
               transition="all 0.2s"
-              height="45px"
-              fontSize="md"
+              height={{ base: "40px", sm: "45px" }} // Smaller height on small screens
+              fontSize={{ base: "sm", sm: "md" }} // Smaller font on small screens
               fontWeight="medium"
             >
               View Details
