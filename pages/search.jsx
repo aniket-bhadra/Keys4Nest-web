@@ -7,15 +7,12 @@ import PropertyCard from "../components/PropertyCard";
 import { fetchApi, baseUrl } from "../utils/fetchApi";
 import noresult from "../assets/images/noresult.svg";
 import themeColors from "../utils/theme";
-//! remove this
-import { tempDetails } from "../temp";
+
 
 const Search = ({ properties }) => {
   const router = useRouter();
   const [prevProperties, setPrevProperties] = useState([]);
   const [showFilterMessage, setShowFilterMessage] = useState(false);
-
-  // properties = tempDetails;
 
   useEffect(() => {
     // Compare current properties with previous properties
