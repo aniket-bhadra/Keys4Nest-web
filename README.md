@@ -49,6 +49,12 @@ Experience the project in action:
 
 ---
 
+### 📱 Mobile View
+
+<img src="READMEASSETS/photos/mobile-preview.png" alt="Home Page Main" width="900"/>
+
+---
+
 ## 📷 Additional Screenshots
 
 ### Extended Home Page
@@ -186,8 +192,8 @@ We welcome contributions! Please follow these steps:
 ## 🚀 **Upcoming Future Feature Progress**
 
 - 🔐 User Login/Logout      ▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░ 35%
-- 💾 Property Save Feature  ▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░ 50%
 - 📱 Mobile App             ▓▓▓▓░░░░░░░░░░░░░░░░░░ 20%
+- 💾 Property Save Feature  ▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░ 35%
 - 🛠️ More Integrations      ░░░░░░░░░░░░░░░░░░░░░░ 0%
 
 Made with ❤️ by [Your Name](https://github.com/yourusername)
