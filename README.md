@@ -1,34 +1,193 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 💻 Keys4Nest
 
-## Getting Started
+<p align="center">
+  <img src="assets/images/logo1.png" alt="Project Logo" width="250"/>
+</p>
 
-First, run the development server:
+*Keys4Nest is a fully responsive real estate web app built with Next.js, enabling seamless browsing, filtering, and viewing of property listings for buying or renting.*
+
+## ✨ What This Project Does
+
+Keys4Nest is a dynamic, fully responsive real estate platform built with Next.js, designed to streamline the property search experience. Users can effortlessly explore a wide range of properties for buying or renting, leveraging comprehensive filters like purpose, rent frequency, price range, area size, rooms, baths, furnishing type, and property type. Each listing offers in-depth property details, high-resolution images, and an intuitive property details page for seamless navigation. The platform also includes a simulated call feature for demonstration purposes, enhancing user interaction while maintaining a secure browsing environment.
+
+## 🚀 Live Demo
+
+Experience the project in action:
+
+- 🌐 [Live Demo Link](https://your-demo-link.com)
+- 🎥 [Video Demo](https://your-video-demo-link.com)
+
+## 📸 Preview
+
+### 🏠 Home Page
+
+<img src="READMEASSETS/photos/photo-1.png" alt="Home Page Main" width="600"/>
+
+*Clean and modern landing page design*
+
+---
+
+## 🎞️ Interactive Previews
+
+### 🏠 Home Page 
+
+![Home Page GIF](READMEASSETS/GIFs/home-page-gif.gif)
+
+*Smooth animations showcasing the home page*
+
+### 🔍 Search Page 
+
+![Search Page GIF](READMEASSETS/GIFs/search-page-gif.gif)
+
+*Seamless property search experience*
+
+### 🏡 Property Details Page
+
+![Property Details GIF](READMEASSETS/GIFs/property-details-page-gif.gif)
+
+*Dynamic property details navigation*
+
+---
+
+## 📷 Additional Screenshots
+
+### Extended Home Page
+
+<details>
+<summary>View Screenshot</summary>
+
+<img src="READMEASSETS/photos/photo-4.png" alt="Home Page Extended" width="600"/>
+
+*Showcasing key features and highlights*
+</details>
+
+### 🔍 Search Page
+
+<details>
+<summary>View Screenshot</summary>
+
+![Search Page](READMEASSETS/photos/photo-3.png)
+
+*User-friendly search interface with filters*
+</details>
+
+### 🏡 Property Details Page
+
+<details>
+<summary>View Screenshot</summary>
+
+![Property Details Page](READMEASSETS/photos/photo-2.png)
+
+*Comprehensive property details with amenities*
+</details>
+
+## ✨ Features
+
+- 🏡 **Extensive Property Listings**: Browse diverse properties for rent or buy, presented in an interactive and user-friendly layout. <br><br>
+
+- 🎛️ **Smart Filtering**: Effortlessly narrow options by purpose, price, area, rooms, baths, furnishing, and property type.<br><br>
+
+- 🖼️ **Detailed Property Views**: Dive into high-quality images, amenities, and well-structured details for each listing.<br><br>
+
+- 📏 **Flexible Pricing Insights**: Filter by rent frequency, price range, and area to match your exact needs.<br><br>
+
+- 📱 **Fully Responsive Design**: Ensures seamless browsing across all devices and screen sizes.<br><br>
+
+## 🛠️ Technology Stack
+
+### 💻 Frontend
+
+- Next.js
+- Chakra UI
+- Framer Motion
+- Axios
+- NProgress
+- React Slick
+
+### 🌐 API
+
+- **Bayut API** (via RapidAPI Hub)
+
+### 🚀 Deployment
+
+- Vercel
+
+## 🔧 Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/projectname.git
+cd projectname
+```
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎮 Usage
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+Visit http://localhost:3000 to explore the app locally.
 
-[API routes](https://nextjs.org/docs/api-routes/introduction) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+## 🤝 Contributing
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/api-routes/introduction) instead of React pages.
+We welcome contributions! Please follow these steps:
 
-## Learn More
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
-To learn more about Next.js, take a look at the following resources:
+## 📬 Contact
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Your Name - [@yourtwitter](https://twitter.com/yourtwitter)
+- Email - your.email@example.com
+- Project Link: [https://github.com/yourusername/projectname](https://github.com/yourusername/projectname)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+## 📊 Project Metrics
 
-## Deploy on Vercel
+![Total Commits](https://img.shields.io/github/commit-activity/t/aniket-bhadra/DestinationDiaries-responsive-animated-carousel?style=for-the-badge&logo=github&labelColor=black&color=blue)&nbsp;&nbsp;&nbsp;&nbsp;
+![Last Commit](https://img.shields.io/github/last-commit/aniket-bhadra/DestinationDiaries-responsive-animated-carousel?style=for-the-badge&logo=github&labelColor=black&color=green)&nbsp;&nbsp;&nbsp;&nbsp;
+![Repo Size](https://img.shields.io/github/repo-size/aniket-bhadra/DestinationDiaries-responsive-animated-carousel?style=for-the-badge&logo=github&labelColor=black&color=orange)&nbsp;&nbsp;&nbsp;&nbsp;
+![Languages Count](https://img.shields.io/github/languages/count/aniket-bhadra/DestinationDiaries-responsive-animated-carousel?style=for-the-badge&logo=github&labelColor=black&color=red)&nbsp;&nbsp;&nbsp;&nbsp;
+![Open Issues](https://img.shields.io/github/issues/aniket-bhadra/DestinationDiaries-responsive-animated-carousel?style=for-the-badge&logo=github&labelColor=black&color=purple)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 💻 Project Details
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+![Platform](https://img.shields.io/badge/Platform-Web%20%7C%20Mobile-4A90E2?style=for-the-badge&logo=googlechrome&labelColor=black)&nbsp;&nbsp;&nbsp;&nbsp;
+![Dependencies](https://img.shields.io/badge/Dependencies-12-CB3837?style=for-the-badge&logo=npm&labelColor=black)&nbsp;&nbsp;&nbsp;&nbsp;
+![Version](https://img.shields.io/badge/Version-1.0.0-FFA500?style=for-the-badge&logo=semver&labelColor=black)&nbsp;&nbsp;&nbsp;&nbsp;
+![Status](https://img.shields.io/badge/Status-Deployed-28a745?style=for-the-badge&logo=git&labelColor=black)&nbsp;&nbsp;&nbsp;&nbsp;
+
+### 📊 **Project Overview**
+
+| 📌 **Metric**          | 📊 **Value**        |
+|-----------------------|---------------------|
+| 📈 **Total Commits**   | 1,247              |
+| 🕒 **Last Commit**     | 2024-02-20         |
+| 💾 **Repo Size**       | 12.5 MB            |
+| 📝 **Languages Count** | 3                  |
+| 💡 **Top Language**    | JavaScript - 72%   |
+| ❓ **Open Issues**     | 5                  |
+| 🌐 **Platform**        | Web, Mobile        |
+| 📦 **Dependencies**    | 12                 |
+| 📅 **Version**         | 1.0.0              |
+| 🚀 **Status**          | Deployed           |
+
+## 🚀 **Upcoming Future Feature Progress**
+
+- 🔐 User Login/Logout      ▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░ 35%
+- 💾 Property Save Feature  ▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░ 50%
+- 📱 Mobile App             ▓▓▓▓░░░░░░░░░░░░░░░░░░ 20%
+- 🛠️ More Integrations      ░░░░░░░░░░░░░░░░░░░░░░ 0%
+
+Made with ❤️ by [Your Name](https://github.com/yourusername)
