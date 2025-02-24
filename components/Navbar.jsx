@@ -43,7 +43,7 @@ const Navbar = () => {
             href={
               item === "Rent"
                 ? `/search?purpose=for-rent`
-                : `search?purpose=for-sale`
+                : `/search?purpose=for-sale`
             }
             passHref
             style={{ position: "relative" }}

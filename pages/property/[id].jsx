@@ -170,7 +170,7 @@ const PropertyDetails = ({
               </Flex>
 
               {/* Amenities Section */}
-              {amenities.length > 0 && (
+              {amenities?.length > 0 && (
                 <Box>
                   <Text
                     fontSize="xl"
