@@ -4,7 +4,7 @@
   <img src="assets/images/logo1.png" alt="Project Logo" width="250"/>
 </p>
 
-*Keys4Nest is a fully responsive real estate web app built with Next.js, enabling seamless browsing, filtering, and viewing of property listings for buying or renting.*
+_Keys4Nest is a fully responsive real estate web app built with Next.js, enabling seamless browsing, filtering, and viewing of property listings for buying or renting._
 
 ## ✨ What This Project Does
 
@@ -21,37 +21,35 @@ Experience the project in action:
 
 ### 🏠 Home Page
 
-<img src="READMEASSETS/photos/photo-1.png" alt="Home Page Main" width="600"/>
+<img src="READMEASSETS/photos/photo-1.png" alt="Home Page Main" width="800"/>
 
-*Clean and modern landing page design*
+_Clean and modern landing page design_
 
 ---
 
 ## 🎞️ Interactive Previews
 
-### 🏠 Home Page 
+### 🏠 Home Page
 
 ![Home Page GIF](READMEASSETS/GIFs/home-page-gif.gif)
 
-*Smooth animations showcasing the home page*
+_Smooth animations showcasing the home page_
 
-### 🔍 Search Page 
+### 🔍 Search Page
 
 ![Search Page GIF](READMEASSETS/GIFs/search-page-gif.gif)
 
-*Seamless property search experience*
+_Seamless property search experience_
 
 ### 🏡 Property Details Page
 
 ![Property Details GIF](READMEASSETS/GIFs/property-details-page-gif.gif)
 
-*Dynamic property details navigation*
-
----
+_Dynamic property details navigation_
 
 ### 📱 Mobile View
 
-<img src="READMEASSETS/photos/mobile-preview.png" alt="Home Page Main" width="900"/>
+## ![Mobile View GIF](READMEASSETS/GIFs/mobile-view-gif.gif)
 
 ---
 
@@ -64,7 +62,8 @@ Experience the project in action:
 
 <img src="READMEASSETS/photos/photo-4.png" alt="Home Page Extended" width="600"/>
 
-*Showcasing key features and highlights*
+_Showcasing key features and highlights_
+
 </details>
 
 ### 🔍 Search Page
@@ -74,7 +73,19 @@ Experience the project in action:
 
 ![Search Page](READMEASSETS/photos/photo-3.png)
 
-*User-friendly search interface with filters*
+_User-friendly search interface with filters_
+
+</details>
+
+### 🔍 Searching Properties
+
+<details>
+<summary>View Screenshot</summary>
+
+![Search Page](READMEASSETS/photos/searching.png)
+
+_User-friendly searching_
+
 </details>
 
 ### 🏡 Property Details Page
@@ -84,18 +95,30 @@ Experience the project in action:
 
 ![Property Details Page](READMEASSETS/photos/photo-2.png)
 
-*Comprehensive property details with amenities*
+_Comprehensive property details with amenities_
+
+</details>
+
+### 📱 Mobile Preview
+
+<details>
+<summary>View Screenshot</summary>
+
+![Mobile Preview](READMEASSETS/photos/mobile-preview.png)
+
+_Comprehensive property details with amenities_
+
 </details>
 
 ## ✨ Features
 
 - 🏡 **Extensive Property Listings**: Browse diverse properties for rent or buy, presented in an interactive and user-friendly layout. <br><br>
 
-- 🎛️ **Smart Filtering**: Effortlessly narrow options by purpose, price, area, rooms, baths, furnishing, and property type.<br><br>
+- 🎛️ **Smart Filtering**: Effortlessly narrow options by purpose, price, rent frequency, area, rooms, baths, furnishing, and property type.<br><br>
+
+- 🔍 **Property Search Functionality**: Quickly search and find properties using a streamlined search feature.<br><br>
 
 - 🖼️ **Detailed Property Views**: Dive into high-quality images, amenities, and well-structured details for each listing.<br><br>
-
-- 📏 **Flexible Pricing Insights**: Filter by rent frequency, price range, and area to match your exact needs.<br><br>
 
 - 📱 **Fully Responsive Design**: Ensures seamless browsing across all devices and screen sizes.<br><br>
 
@@ -176,24 +199,24 @@ We welcome contributions! Please follow these steps:
 
 ### 📊 **Project Overview**
 
-| 📌 **Metric**          | 📊 **Value**        |
-|-----------------------|---------------------|
-| 📈 **Total Commits**   | 1,247              |
-| 🕒 **Last Commit**     | 2024-02-20         |
-| 💾 **Repo Size**       | 12.5 MB            |
-| 📝 **Languages Count** | 3                  |
-| 💡 **Top Language**    | JavaScript - 72%   |
-| ❓ **Open Issues**     | 5                  |
-| 🌐 **Platform**        | Web, Mobile        |
-| 📦 **Dependencies**    | 12                 |
-| 📅 **Version**         | 1.0.0              |
-| 🚀 **Status**          | Deployed           |
+| 📌 **Metric**          | 📊 **Value**     |
+| ---------------------- | ---------------- |
+| 📈 **Total Commits**   | 1,247            |
+| 🕒 **Last Commit**     | 2024-02-20       |
+| 💾 **Repo Size**       | 12.5 MB          |
+| 📝 **Languages Count** | 3                |
+| 💡 **Top Language**    | JavaScript - 72% |
+| ❓ **Open Issues**     | 5                |
+| 🌐 **Platform**        | Web, Mobile      |
+| 📦 **Dependencies**    | 12               |
+| 📅 **Version**         | 1.0.0            |
+| 🚀 **Status**          | Deployed         |
 
 ## 🚀 **Upcoming Future Feature Progress**
 
-- 🔐 User Login/Logout      ▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░ 35%
-- 📱 Mobile App             ▓▓▓▓░░░░░░░░░░░░░░░░░░ 20%
-- 💾 Property Save Feature  ▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░ 35%
-- 🛠️ More Integrations      ░░░░░░░░░░░░░░░░░░░░░░ 0%
+- 🔐 User Login/Logout ▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░ 35%
+- 📱 Mobile App ▓▓▓▓░░░░░░░░░░░░░░░░░░ 20%
+- 💾 Property Save Feature ▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░ 35%
+- 🛠️ More Integrations ░░░░░░░░░░░░░░░░░░░░░░ 0%
 
 Made with ❤️ by [Your Name](https://github.com/yourusername)
