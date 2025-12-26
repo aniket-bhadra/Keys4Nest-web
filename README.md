@@ -14,8 +14,7 @@ Keys4Nest is a dynamic, fully responsive real estate platform built with Next.js
 
 Experience the project in action:
 
-- 🌐 [Live Demo Link](https://your-demo-link.com)
-- 🎥 [Video Demo](https://your-video-demo-link.com)
+- 🌐 [Live Demo Link](https://aniket-bhadra.github.io/)
 
 ## 📸 Preview
 
@@ -57,58 +56,40 @@ _Dynamic property details navigation_
 
 ### Extended Home Page
 
-<details>
-<summary>View Screenshot</summary>
 
 <img src="READMEASSETS/photos/photo-4.png" alt="Home Page Extended" width="600"/>
 
 _Showcasing key features and highlights_
 
-</details>
 
 ### 🔍 Search Page
 
-<details>
-<summary>View Screenshot</summary>
+
 
 ![Search Page](READMEASSETS/photos/photo-3.png)
 
 _User-friendly search interface with filters_
 
-</details>
 
 ### 🔍 Searching Properties
-
-<details>
-<summary>View Screenshot</summary>
 
 ![Search Page](READMEASSETS/photos/searching.png)
 
 _User-friendly searching_
 
-</details>
 
 ### 🏡 Property Details Page
-
-<details>
-<summary>View Screenshot</summary>
 
 ![Property Details Page](READMEASSETS/photos/photo-2.png)
 
 _Comprehensive property details with amenities_
 
-</details>
-
 ### 📱 Mobile Preview
-
-<details>
-<summary>View Screenshot</summary>
 
 ![Mobile Preview](READMEASSETS/photos/mobile-preview.png)
 
 _Comprehensive property details with amenities_
 
-</details>
 
 ## ✨ Features
 
@@ -178,9 +159,8 @@ We welcome contributions! Please follow these steps:
 
 ## 📬 Contact
 
-- Your Name - [@yourtwitter](https://twitter.com/yourtwitter)
-- Email - your.email@example.com
-- Project Link: [https://github.com/yourusername/projectname](https://github.com/yourusername/projectname)
+- linkedin - [https://www.linkedin.com/in/aniket-bhadra/](https://www.linkedin.com/in/aniket-bhadra/)
+- Email - aniketbhadra2@gmail.com
 
 ## 📊 Project Metrics
 
@@ -219,4 +199,4 @@ We welcome contributions! Please follow these steps:
 - 💾 Property Save Feature ▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░ 35%
 - 🛠️ More Integrations ░░░░░░░░░░░░░░░░░░░░░░ 0%
 
-Made with ❤️ by [Your Name](https://github.com/yourusername)
+Made with ❤️ by [Aniket Bhadra](https://github.com/aniket-bhadra/)
